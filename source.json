@@ -18,6 +18,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.7.0",
+          "buildVersion": "1120547232",
+          "date": "2026-11-26",
+          "localizedDescription": "Instagram 457.0.0\n\n✨ Sparkle for Instagram — v1.7.0\n\n🧪 Tested on: Instagram 457.0.0, 410.1.0\n\n🆕 The first version built for iPhone Duo! Hold any tab to jump wherever you want, or switch to the real iOS tab bar. You can choose how saved files are named, the photo and video editors are rebuilt from scratch, and chats can stay seen only on your device. You can filter reels out of profile grids, you can reorder your highlights, and reels can be paused by holding them again.\n\n🔔 Notifications not working on your sideloaded install? The new Notification Support page in Tools tells you why and what to do.\n\n🛠 Also: Voice message downloads in chats work again, screens that grow with your text size, and plenty of smaller fixes.\n\n📝 Full changelog: click here\n\n🚀 Sideloading (IPA):\n• v457.0.0 with plugins: for paid certificate (Feather, Ksign, etc.)\n• v457.0.0 without plugins: for free certificate (AltStore, SideStore, LiveContainer, etc.)",
+          "downloadURL": "https://pub-29adcf2845034b5fb588ff2ee0291201.r2.dev/v1.7.0-1120547232/Instagram-1.7.0.ipa",
+          "size": 397780988,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.6.1",
           "buildVersion": "1106185088",
           "date": "2026-11-06",
@@ -36,10 +45,10 @@
           "minOSVersion": "15.0"
         }
       ],
-      "version": "1.6.1",
-      "versionDate": "2026-11-06",
-      "downloadURL": "https://pub-29adcf2845034b5fb588ff2ee0291201.r2.dev/v1.6.1-1106185088/Instagram-1.6.1.ipa",
-      "size": 382978359
+      "version": "1.7.0",
+      "versionDate": "2026-11-26",
+      "downloadURL": "https://pub-29adcf2845034b5fb588ff2ee0291201.r2.dev/v1.7.0-1120547232/Instagram-1.7.0.ipa",
+      "size": 397780988
     }
   ],
   "news": []
